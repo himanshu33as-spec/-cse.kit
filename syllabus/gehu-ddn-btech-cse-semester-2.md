@@ -1,6 +1,11 @@
 # B.Tech CSE — Semester 2 Syllabus
 ## Graphic Era Hill University (GEHU), Dehradun
 
+> 📚 **Unit names + topic-by-topic checklist:** see the companion file
+> [`gehu-ddn-btech-cse-semester-2-topics-and-units.md`](gehu-ddn-btech-cse-semester-2-topics-and-units.md)
+> — every unit of TCS201, TMA201, TCH201, TEC201, THU201 & TEV201 broken into
+> separate topics, plus lab experiment lists.
+
 > **Which university?** GEHU = **Graphic Era Hill University, Dehradun**
 > (`gehu.ac.in`, B.Tech I-Year site: `btechgehu.in`, CSE dept site: `btechcsegehu.in`).
 > This is **not** GEU = Graphic Era (Deemed to be University), Dehradun (`geu.ac.in` /
